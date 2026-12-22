@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+
+# Local env & key files
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Vercel local state
+.vercel/
+
+# Logs & temp
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Backups, scratch & local financial/test exports
+*.bak
+backup*/
+scratch/
+qa_*.csv
+ledgerly-*.csv
